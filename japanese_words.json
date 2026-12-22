@@ -1,24 +1,111 @@
 {
-"Japanese_Words" : {
-
-    "Beginner" : {
-        "chat": { "Kanji": "猫", "Hiragana": "ねこ", "Traduction": "Chat", "Sens": "L'animal" },
-        "chien": { "Kanji": "犬", "Hiragana": "いぬ", "Traduction": "Chien", "Sens": "L'animal" },
-        "poisson": { "Kanji": "魚", "Hiragana": "さかな", "Traduction": "Poisson", "Sens": "L'animal ou l'aliment" },
-        "eau": { "Kanji": "水", "Hiragana": "みず", "Traduction": "Eau", "Sens": "Eau froide ou à température ambiante" },
-        "feu": { "Kanji": "火", "Hiragana": "ひ", "Traduction": "Feu", "Sens": "La flamme, le feu" },
-        "montagne": { "Kanji": "山", "Hiragana": "やま", "Traduction": "Montagne", "Sens": "Le relief" },
-        "rivière": { "Kanji": "川", "Hiragana": "かわ", "Traduction": "Rivière", "Sens": "Rivière ou fleuve" },
-        "arbre": { "Kanji": "木", "Hiragana": "き", "Traduction": "Arbre", "Sens": "L'arbre, mais aussi le bois" },
-        "fleur": { "Kanji": "花", "Hiragana": "はな", "Traduction": "Fleur", "Sens": "La fleur" },
-        "ciel": { "Kanji": "空", "Hiragana": "そら", "Traduction": "Ciel", "Sens": "Le ciel qu'on voit" },
-        "personne": { "Kanji": "人", "Hiragana": "ひと", "Traduction": "Personne", "Sens": "Un être humain, quelqu'un" },
-        "livre": { "Kanji": "本", "Hiragana": "ほん", "Traduction": "Livre", "Sens": "Le livre" },
-        "voiture": { "Kanji": "車", "Hiragana": "くるま", "Traduction": "Voiture", "Sens": "La voiture" },
-        "école": { "Kanji": "学校", "Hiragana": "がっこう", "Traduction": "École", "Sens": "L'établissement scolaire" },
-        "japon": { "Kanji": "日本", "Hiragana": "にほん", "Traduction": "Japon", "Sens": "Le pays" }
-        }
-
+  "Japanese_Words": {
+    "Beginner": {
+      "chat": {
+        "Kanji": "猫",
+        "Hiragana": "ねこ",
+        "Traduction": "Chat",
+        "Sens": "L'animal",
+        "Error": 0
+      },
+      "chien": {
+        "Kanji": "犬",
+        "Hiragana": "いぬ",
+        "Traduction": "Chien",
+        "Sens": "L'animal",
+        "Error": 0
+      },
+      "poisson": {
+        "Kanji": "魚",
+        "Hiragana": "さかな",
+        "Traduction": "Poisson",
+        "Sens": "L'animal ou l'aliment",
+        "Error": 1
+      },
+      "eau": {
+        "Kanji": "水",
+        "Hiragana": "みず",
+        "Traduction": "Eau",
+        "Sens": "Eau froide ou à température ambiante",
+        "Error": 0
+      },
+      "feu": {
+        "Kanji": "火",
+        "Hiragana": "ひ",
+        "Traduction": "Feu",
+        "Sens": "La flamme, le feu",
+        "Error": 0
+      },
+      "montagne": {
+        "Kanji": "山",
+        "Hiragana": "やま",
+        "Traduction": "Montagne",
+        "Sens": "Le relief",
+        "Error": 0
+      },
+      "rivière": {
+        "Kanji": "川",
+        "Hiragana": "かわ",
+        "Traduction": "Rivière",
+        "Sens": "Rivière ou fleuve",
+        "Error": 0
+      },
+      "arbre": {
+        "Kanji": "木",
+        "Hiragana": "き",
+        "Traduction": "Arbre",
+        "Sens": "L'arbre, mais aussi le bois",
+        "Error": 0
+      },
+      "fleur": {
+        "Kanji": "花",
+        "Hiragana": "はな",
+        "Traduction": "Fleur",
+        "Sens": "La fleur",
+        "Error": 0
+      },
+      "ciel": {
+        "Kanji": "空",
+        "Hiragana": "そら",
+        "Traduction": "Ciel",
+        "Sens": "Le ciel qu'on voit",
+        "Error": 0
+      },
+      "personne": {
+        "Kanji": "人",
+        "Hiragana": "ひと",
+        "Traduction": "Personne",
+        "Sens": "Un être humain, quelqu'un",
+        "Error": 0
+      },
+      "livre": {
+        "Kanji": "本",
+        "Hiragana": "ほん",
+        "Traduction": "Livre",
+        "Sens": "Le livre",
+        "Error": 0
+      },
+      "voiture": {
+        "Kanji": "車",
+        "Hiragana": "くるま",
+        "Traduction": "Voiture",
+        "Sens": "La voiture",
+        "Error": 0
+      },
+      "école": {
+        "Kanji": "学校",
+        "Hiragana": "がっこう",
+        "Traduction": "École",
+        "Sens": "L'établissement scolaire",
+        "Error": 0
+      },
+      "japon": {
+        "Kanji": "日本",
+        "Hiragana": "にほん",
+        "Traduction": "Japon",
+        "Sens": "Le pays",
+        "Error": 0
+      }
     }
-
+  }
 }

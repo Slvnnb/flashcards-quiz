@@ -12,5 +12,5 @@ def cards_generator(nb_questions):
     for key in cards:
         result.append(words[key])
 
-    return result
+    return result, data
 
