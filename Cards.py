@@ -12,10 +12,13 @@ def cards_generator(nb_questions):
     for key in deck:
         weights.append(words[key]["Error"] + 1)
 
-    cards = random.choices(deck, weights=weights, k=nb_questions)
     result = []
-    for key in cards:
-        result.append(words[key])
+    for i in range(nb_questions):
+        card = random.choices(deck, weights=weights, k=1)[0]
+        pos = deck.index(card)
+        deck.pop(pos)
+        weights.pop(pos)
+        result.append(words[card])
 
     return result, data
 

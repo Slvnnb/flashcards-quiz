@@ -1,9 +1,11 @@
 import json
 from Cards import cards_generator
 
-nb_questions = 5
+nb_questions = 15
 score = 0 
+
 deck, data = cards_generator(nb_questions)
+
 for card in deck:
     answer = input(f"What it means : {card['Kanji']}, ({card['Hiragana']}) ? ")
     card_cleaning = card["Traduction"].strip().lower()
