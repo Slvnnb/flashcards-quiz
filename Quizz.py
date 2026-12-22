@@ -8,7 +8,6 @@ for card in deck:
     answer = input(f"What it means : {card['Kanji']}, ({card['Hiragana']}) ? ")
     card_cleaning = card["Traduction"].strip().lower()
     answer_cleaning = answer.strip().lower()
-
     if answer_cleaning == card_cleaning:
         print("Very good !")
         score += 1

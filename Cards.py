@@ -7,7 +7,12 @@ def cards_generator(nb_questions):
         data = json.load(f)
     words = data["Japanese_Words"]["Beginner"]
     deck = list(words.keys())
-    cards = random.sample(deck, nb_questions)
+
+    weights = []
+    for key in deck:
+        weights.append(words[key]["Error"] + 1)
+
+    cards = random.choices(deck, weights=weights, k=nb_questions)
     result = []
     for key in cards:
         result.append(words[key])
