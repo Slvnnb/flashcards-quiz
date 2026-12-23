@@ -19,5 +19,7 @@ while True:
     if choice == 3:
         print("See you soon !!")
         break
+    else:
+        print("Please choose 1, 2 or 3")
 
 
