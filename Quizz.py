@@ -2,6 +2,7 @@ import json
 from Cards import cards_generator
 
 
+
 def quiz_start(nb_questions):
     
     score = 0 
