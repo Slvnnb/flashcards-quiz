@@ -1,6 +1,7 @@
 from Quizz import quiz_start
 from Cards import add_flashcards
 from json_handler import load_json
+from inputs import ask_number
 
 while True:
     print("========== Japanese Flashcards Quiz ==========")
@@ -8,24 +9,14 @@ while True:
     print("2) Add new cards")
     print("3) Quit")
 
-    while True:
-        try:
-            choice = int(input("What do you want to do ?  "))
-            break
-        except ValueError:
-            print("That's not a number ! ")
-
+    choice = ask_number("What do you want to do ? ")
+ 
     if choice == 1:
         data = load_json()
         print(list(data["Japanese_Words"].keys()))
 
         difficulty = input("Which difficulty do you want to review: ").strip().upper()
-        while True:
-            try:
-                nb_questions = int(input("How many cards do you want to review ? "))
-                break
-            except ValueError:
-                print("That's not a number ! ")
+        nb_questions = ask_number("How many cards do you want to review ? ")
         quiz_start(difficulty, nb_questions)
 
     elif choice == 2:
