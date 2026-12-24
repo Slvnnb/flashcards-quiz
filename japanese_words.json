@@ -1,6 +1,6 @@
 {
   "Japanese_Words": {
-    "Beginner": {
+    "N5": {
       "chat": {
         "Kanji": "猫",
         "Hiragana": "ねこ",
@@ -20,7 +20,7 @@
         "Hiragana": "さかな",
         "Traduction": "Poisson",
         "Sens": "L'animal ou l'aliment",
-        "Error": 1
+        "Error": 3
       },
       "eau": {
         "Kanji": "水",
@@ -69,7 +69,7 @@
         "Hiragana": "そら",
         "Traduction": "Ciel",
         "Sens": "Le ciel qu'on voit",
-        "Error": 0
+        "Error": 9
       },
       "personne": {
         "Kanji": "人",
@@ -83,7 +83,7 @@
         "Hiragana": "ほん",
         "Traduction": "Livre",
         "Sens": "Le livre",
-        "Error": 0
+        "Error": 1
       },
       "voiture": {
         "Kanji": "車",
@@ -104,6 +104,22 @@
         "Hiragana": "にほん",
         "Traduction": "Japon",
         "Sens": "Le pays",
+        "Error": 0
+      },
+      "house": {
+        "Kanji": "家",
+        "Hiragana": "いえ",
+        "Traduction": "House",
+        "Sens": "The house",
+        "Error": 0
+      }
+    },
+    "N4": {
+      "voyage": {
+        "Kanji": "旅行",
+        "Hiragana": "りょこう",
+        "Traduction": "Voyage",
+        "Sens": "Partir en voyage",
         "Error": 0
       }
     }

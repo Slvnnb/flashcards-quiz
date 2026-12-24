@@ -4,7 +4,7 @@ from json_handler import load_json, save_json
 
 def cards_generator(nb_questions):
     data = load_json()
-    words = data["Japanese_Words"]["Beginner"]
+    words = data["Japanese_Words"]["N5"]
     deck = list(words.keys())
 
     weights = []
@@ -28,13 +28,19 @@ def add_flashcards():
 
     for i in range(nb_new_cards):
         print(f"===== Card number {i + 1} =====")
-        card_name = input("What is the name of your card? ").strip()
+        
+        difficulty = input("What is the difficulty ? ").strip().upper()
+
+        if difficulty not in data["Japanese_Words"]:
+            data["Japanese_Words"][difficulty] = {}
+
         kanji = input("Kanji: ").strip()
         hiragana = input("Hiragana: ").strip()
         traduction = input("Translation: ").strip()
         meaning = input("Meaning: ").strip()
+        card_name = traduction.lower()
 
-        data["Japanese_Words"]["Beginner"][card_name] = {
+        data["Japanese_Words"][difficulty][card_name] = {
             "Kanji": kanji,
             "Hiragana": hiragana,
             "Traduction": traduction,
@@ -43,6 +49,8 @@ def add_flashcards():
         }
 
         save_json(data)
+
+
 
         
 
