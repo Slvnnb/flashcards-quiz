@@ -2,9 +2,9 @@ import random
 from json_handler import load_json, save_json
 
 
-def cards_generator(nb_questions):
+def cards_generator(difficulty, nb_questions):
     data = load_json()
-    words = data["Japanese_Words"]["N5"]
+    words = data["Japanese_Words"][difficulty]
     deck = list(words.keys())
 
     weights = []

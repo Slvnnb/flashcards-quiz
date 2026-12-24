@@ -2,9 +2,9 @@ from Cards import cards_generator
 from json_handler import save_json
 
 
-def quiz_start(nb_questions):
+def quiz_start(difficulty, nb_questions):
     score = 0
-    deck, data = cards_generator(nb_questions)
+    deck, data = cards_generator(difficulty, nb_questions)
 
     for card in deck:
         answer = input(f"What does {card['Kanji']} ({card['Hiragana']}) mean? ")

@@ -1,5 +1,6 @@
 from Quizz import quiz_start
 from Cards import add_flashcards
+from json_handler import load_json
 
 
 while True:
@@ -12,11 +13,14 @@ while True:
     choice = int(input("What do you want to do ?  "))
 
     if choice == 1:
+        data = load_json()
+        print(list(data["Japanese_Words"].keys()))
+        difficulty = input("Which difficulty do you want to review: ").strip().upper()
         nb_questions = int(input("How many cards do you want to review ? "))
-        quiz_start(nb_questions)
-    if choice == 2:
+        quiz_start(difficulty, nb_questions)
+    elif choice == 2:
         add_flashcards()
-    if choice == 3:
+    elif choice == 3:
         print("See you soon !!")
         break
     else:
