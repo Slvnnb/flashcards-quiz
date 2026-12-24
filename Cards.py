@@ -24,7 +24,13 @@ def cards_generator(difficulty, nb_questions):
 
 def add_flashcards():
     data = load_json()
-    nb_new_cards = int(input("How many cards do you want to add? "))
+
+    while True:
+        try:
+            nb_new_cards = int(input("How many cards do you want to add? "))
+            break
+        except ValueError:
+            print("That's not a number !")
 
     for i in range(nb_new_cards):
         print(f"===== Card number {i + 1} =====")
