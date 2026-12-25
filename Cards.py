@@ -7,6 +7,7 @@ def cards_generator(difficulty, nb_questions):
     data = load_json()
     words = data["Japanese_Words"][difficulty]
     deck = list(words.keys())
+    nb_questions = min(nb_questions, len(deck))
 
     weights = []
     for key in deck:

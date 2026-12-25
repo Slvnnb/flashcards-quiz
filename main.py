@@ -14,9 +14,8 @@ while True:
     if choice == 1:
         data = load_json()
         print(list(data["Japanese_Words"].keys()))
-
         difficulty = input("Which difficulty do you want to review: ").strip().upper()
-        nb_questions = ask_number("How many cards do you want to review ? ")
+        nb_questions = ask_number("How many cards do you want to review ? ") 
         quiz_start(difficulty, nb_questions)
 
     elif choice == 2:
