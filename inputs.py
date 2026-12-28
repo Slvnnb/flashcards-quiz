@@ -15,7 +15,15 @@ def ask_difficulty(message):
         difficulty = input(message).strip().upper()
 
         if difficulty not in LEVELS:
-            print("This difficulty don't exist !")
+            print("This difficulty doesn't exist !")
 
         else:
             return difficulty
+
+def has_cards(difficulty, json_data):
+
+    if difficulty not in json_data["Japanese_Words"]:
+        print(f"There are no {difficulty} cards yet.")
+        return False
+    else:
+        return True

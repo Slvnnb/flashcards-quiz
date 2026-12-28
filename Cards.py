@@ -24,15 +24,13 @@ def cards_generator(difficulty, nb_questions):
     return result, data
 
 
-def add_flashcards():
+def add_flashcards(difficulty):
     data = load_json()
     nb_new_cards = ask_number("How many cards do you want to add ? ")
     
     for i in range(nb_new_cards):
         print(f"===== Card number {i + 1} =====")
         
-        difficulty = input("What is the difficulty ? ").strip().upper()
-
         if difficulty not in data["Japanese_Words"]:
             data["Japanese_Words"][difficulty] = {}
 
