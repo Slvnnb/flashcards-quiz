@@ -27,18 +27,29 @@ def cards_generator(difficulty, nb_questions):
 def add_flashcards(difficulty):
     data = load_json()
     nb_new_cards = ask_number("How many cards do you want to add ? ")
-    
-    for i in range(nb_new_cards):
-        print(f"===== Card number {i + 1} =====")
-        
+    count = 0
+
+    while count < nb_new_cards:
+
+        print(f"===== Card number {count + 1} =====")
+            
         if difficulty not in data["Japanese_Words"]:
             data["Japanese_Words"][difficulty] = {}
 
-        kanji = input("Kanji: ").strip()
+        kanji = input("Kanji (leave empty to exit): ").strip()
+
+        if kanji == "":
+            break
         hiragana = input("Hiragana: ").strip()
         traduction = input("Translation: ").strip()
         meaning = input("Meaning: ").strip()
         card_name = traduction.lower()
+
+        if card_name in data["Japanese_Words"][difficulty]:
+            print("This card already exist !")
+            continue
+
+        count += 1
 
         data["Japanese_Words"][difficulty][card_name] = {
             "Kanji": kanji,
@@ -53,8 +64,3 @@ def add_flashcards(difficulty):
 
 
         
-
-        
-        
-
-
