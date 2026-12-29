@@ -14,13 +14,11 @@ while True:
     if choice == 1:
         data = load_json()
         difficulty = ask_difficulty("Which difficulty do you want to review: ")
-        proof = has_cards(difficulty, data)
-        if proof == False:
+        if not has_cards(difficulty, data):
             answer = input("Do you want to add some cards: yes or no ? ").strip().lower()
             if answer == "yes":
                 add_flashcards(difficulty)
-            elif answer == "no":
-                continue
+            continue
         nb_questions = ask_number("How many cards do you want to review ? ") 
         quiz_start(difficulty, nb_questions)
 
