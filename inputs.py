@@ -22,7 +22,7 @@ def ask_difficulty(message):
 
 def has_cards(difficulty, json_data):
 
-    if difficulty not in json_data["Japanese_Words"]:
+    if difficulty not in json_data["Japanese_Words"] or len(json_data["Japanese_Words"][difficulty]) == 0:
         print(f"There are no {difficulty} cards yet.")
         return False
     else:
